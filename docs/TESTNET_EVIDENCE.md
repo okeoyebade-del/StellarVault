@@ -105,3 +105,20 @@ These transactions were made through the StellarVault web app (`app/`), using th
 | A5 | Security → "Ask for more than you own" (free simulation) | "The contract said no: You don't have that many shares." | none (simulation) | — |
 
 State after A1–A3: vault 3.00 USDC = 3.00 shares (Alice 2.00, Carol 1.00); the ledger in the app reads "14.3333333 in − 11.3333333 out = 3.00 ✓ matches the vault".
+
+### Recorded demo run
+
+The walkthrough in [`docs/media/demo.gif`](media/demo.gif) was recorded against Testnet, and its transactions are public:
+
+| # | Action in the app | Result | Tx | Ledger |
+|---|---|---|---|---|
+| B1 | Deposit 0.50 USDC | Receipt printed; Carol 1.00 → 1.50; vault 3.50 | [`5182acb7…76b2`](https://stellar.expert/explorer/testnet/tx/5182acb7764085366de6f8deadb842292f5d76e8a4c38a0cf799f985cc7c76b2) | 5973650 |
+| B2 | Hand back 0.50 shares ("Amount in shares") | Receipt: 0.50 USDC out; Carol 1.50 → 1.00; vault 3.00 | [`3cdd5227…14d7`](https://stellar.expert/explorer/testnet/tx/3cdd522771fc73f32712292eeac8672938f1a314c9879dac3f80b680d6e914d7) | 5973657 |
+| B3 | Try to take another holder's shares | Refused on-chain; REJECTED shown in the app | [`81329218…97c4`](https://stellar.expert/explorer/testnet/tx/813292181cd2d5087cd6b19115849551646a3db6c8063ca92d700fc370bc97c4) (FAILED) | 5973664 |
+
+### Totals across all evidence
+
+- Wallets that deposited: 3 (Alice, Bob, Carol).
+- Successful deposits: 6 (D1, D2, D3, Alice's re-deposit, A1, B1).
+- Successful withdrawals: 7 (W1–W4, A2, B2, plus the disclosed f82da0fe).
+- Rejected on-chain: 4 (R1, R2, A3, B3).
