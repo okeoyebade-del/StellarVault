@@ -13,7 +13,7 @@ export const USDC_CODE = "USDC";
 export const USDC_ISSUER = "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5";
 export const WASM_HASH = "42c7ef9e2f6b8b65482e9d10149fed1b2d22d83806c5a5dc9cdb6e8829e9ae3c";
 export const DEPLOY_LEDGER = 5971573;
-export const REPO_URL: string = env.VITE_REPO_URL ?? "";
+export const REPO_URL: string = env.VITE_REPO_URL ?? "https://github.com/okeoyebade-del/StellarVault";
 
 /** Any funded account works as the source for read-only simulations. */
 export const READ_SOURCE = "GDT4GPCO3IKKPSX6JLWC2H64CMYOSBTRFHF5BYBJOIICW5WKLKYTWODU";

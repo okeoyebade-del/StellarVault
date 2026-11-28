@@ -1,6 +1,6 @@
 import { m, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useState } from "react";
-import { FAUCET_URL, KNOWN_TX, VAULT_ID, contractUrl, txUrl } from "../config";
+import { FAUCET_URL, KNOWN_TX, REPO_URL, VAULT_ID, contractUrl, txUrl } from "../config";
 import { formatAmount } from "../lib/amount";
 import { pop, reveal, stagger, wordUp } from "../lib/motion";
 import { fit } from "../lib/fit";
@@ -237,7 +237,7 @@ export function Landing() {
             {[
               ["Product", [["Launch app", "#/vault"], ["How it works", "#/docs"], ["Ledger", "#/ledger"], ["Security", "#/security"]]],
               ["Proof", [["Vault contract ↗", contractUrl(VAULT_ID)], ["Public ledger", "#/ledger"]]],
-              ["Resources", [["Circle test faucet ↗", FAUCET_URL]]],
+              ["Resources", [["Source code ↗", REPO_URL], ["Circle test faucet ↗", FAUCET_URL]]],
             ].map(([h, links]) => (
               <nav key={h as string} aria-label={h as string} style={{ flex: "1 1 150px", display: "flex", flexDirection: "column", gap: 10 }}>
                 <p className="cap" style={{ color: "#9E98B8", marginBottom: 4 }}>{h as string}</p>
