@@ -13,7 +13,7 @@ StellarVault is a Soroban smart-contract vault on **Stellar Testnet**. You depos
 | **Deploy transaction** | [`599e04ef…b361`](https://stellar.expert/explorer/testnet/tx/599e04ef9f8663c1bd0a6f62467b0fd4b0ecdd6a26b0687ddf7dc633ed0eb361) (ledger 5,971,573) |
 | **Contract tests** | 46 / 46 passing · [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md) |
 | **On-chain evidence** | [docs/TESTNET_EVIDENCE.md](docs/TESTNET_EVIDENCE.md) |
-| **Demo** | _Demo URL, screenshots and video: see [Demo](#demo)_ |
+| **Live demo** | **https://okeoyebade-del.github.io/StellarVault/** · walkthrough below |
 
 ---
 
@@ -87,7 +87,19 @@ The app never asks for or stores secret keys or recovery phrases. Your wallet do
 
 ## Demo
 
-_Demo URL, screenshots and the recorded walkthrough are added here._
+**Live app:** https://okeoyebade-del.github.io/StellarVault/ (Stellar Testnet; connect a wallet set to Testnet)
+
+**Recorded walkthrough** (real Testnet transactions, listed under "Recorded demo run" in [TESTNET_EVIDENCE.md](docs/TESTNET_EVIDENCE.md#recorded-demo-run)): landing → launch app → deposit 0.5 USDC → tracker → printed receipt → balance updates → hand back 0.5 shares → ledger → over-redeem check refused → attempt on another holder's shares refused on-chain.
+
+![StellarVault demo](docs/media/demo.gif)
+
+| Landing | Vault |
+|---|---|
+| ![Landing](docs/media/landing.jpg) | ![Vault](docs/media/vault.jpg) |
+| **Ledger** | **Security** |
+| ![Ledger](docs/media/ledger.jpg) | ![Security](docs/media/security.jpg) |
+
+> The recording was made with the app's local `e2e` signer (a throwaway Testnet demo key), so no wallet pop-up appears in it. With a real wallet, your wallet asks you to approve at the "Approve in your wallet" step. The e2e signer only exists in `npm run dev:e2e` and is not in production builds.
 
 ## Scope
 
