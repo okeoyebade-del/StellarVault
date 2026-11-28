@@ -116,9 +116,21 @@ The walkthrough in [`docs/media/demo.gif`](media/demo.gif) was recorded against 
 | B2 | Hand back 0.50 shares ("Amount in shares") | Receipt: 0.50 USDC out; Carol 1.50 → 1.00; vault 3.00 | [`3cdd5227…14d7`](https://stellar.expert/explorer/testnet/tx/3cdd522771fc73f32712292eeac8672938f1a314c9879dac3f80b680d6e914d7) | 5973657 |
 | B3 | Try to take another holder's shares | Refused on-chain; REJECTED shown in the app | [`81329218…97c4`](https://stellar.expert/explorer/testnet/tx/813292181cd2d5087cd6b19115849551646a3db6c8063ca92d700fc370bc97c4) (FAILED) | 5973664 |
 
+### Demo video run
+
+The video [`docs/media/stellarvault-demo.mp4`](media/stellarvault-demo.mp4) (87 s, 1440×900) was recorded in real time against Testnet by [`scripts/record-demo.mjs`](../scripts/record-demo.mjs). Its transactions:
+
+| # | Action in the app | Tx | Ledger |
+|---|---|---|---|
+| C1 | Deposit 0.25 USDC → receipt, Carol 1.00 → 1.25 | [`240c3984…d535`](https://stellar.expert/explorer/testnet/tx/240c39846d6a06ab1c465cececd7e1ed7cf1b291ca036ab54b2dd94edf64d535) | 5973845 |
+| C2 | Hand back 0.25 shares → receipt, Carol 1.25 → 1.00 | [`933561b5…a5f0`](https://stellar.expert/explorer/testnet/tx/933561b572399cd9b0145f695f6f121d742fb227fd9d5bcea00ade2191aba5f0) | 5973848 |
+| C3 | Take another holder's shares → REJECTED | [`9fc0228c…eb5d`](https://stellar.expert/explorer/testnet/tx/9fc0228c791d6331730876ff27144ce3003f23b1d1b0dcc9df86fb54555aeb5d) (FAILED) | 5973854 |
+
+A first take of the video ran the same three steps ([`029f5fff`](https://stellar.expert/explorer/testnet/tx/029f5fffc36f), [`df9473d5`](https://stellar.expert/explorer/testnet/tx/df9473d5dd83), [`719dfae5`](https://stellar.expert/explorer/testnet/tx/719dfae58714) FAILED) and was discarded because its captions ran ahead of the confirmations. Those transactions are real and appear in the ledger.
+
 ### Totals across all evidence
 
 - Wallets that deposited: 3 (Alice, Bob, Carol).
-- Successful deposits: 6 (D1, D2, D3, Alice's re-deposit, A1, B1).
-- Successful withdrawals: 7 (W1–W4, A2, B2, plus the disclosed f82da0fe).
-- Rejected on-chain: 4 (R1, R2, A3, B3).
+- Successful deposits: 8 (D1, D2, D3, Alice's re-deposit, A1, B1, C1, plus the first video take).
+- Successful withdrawals: 9 (W1–W4, A2, B2, C2, the first video take, plus the disclosed f82da0fe).
+- Rejected on-chain: 6 (R1, R2, A3, B3, C3, plus the first video take).

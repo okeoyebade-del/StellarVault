@@ -89,7 +89,13 @@ The app never asks for or stores secret keys or recovery phrases. Your wallet do
 
 **Live app:** https://okeoyebade-del.github.io/StellarVault/ (Stellar Testnet; connect a wallet set to Testnet)
 
-**Recorded walkthrough** (real Testnet transactions, listed under "Recorded demo run" in [TESTNET_EVIDENCE.md](docs/TESTNET_EVIDENCE.md#recorded-demo-run)): landing → launch app → deposit 0.5 USDC → tracker → printed receipt → balance updates → hand back 0.5 shares → ledger → over-redeem check refused → attempt on another holder's shares refused on-chain.
+### 🎬 Demo video
+
+**[▶ Watch the demo video (MP4, 87 s)](docs/media/stellarvault-demo.mp4)** · [direct download](https://github.com/okeoyebade-del/StellarVault/raw/main/docs/media/stellarvault-demo.mp4)
+
+Recorded in real time against Stellar Testnet: landing → launch app → connect wallet → deposit 0.25 USDC (tracker → printed receipt → balances update) → hand back 0.25 shares → ledger → over-redeem check refused → attempt on another holder's shares **refused on-chain**. Every transaction in it is listed under [Demo video run](docs/TESTNET_EVIDENCE.md#demo-video-run).
+
+Quick look (GIF):
 
 ![StellarVault demo](docs/media/demo.gif)
 
@@ -99,7 +105,7 @@ The app never asks for or stores secret keys or recovery phrases. Your wallet do
 | **Ledger** | **Security** |
 | ![Ledger](docs/media/ledger.jpg) | ![Security](docs/media/security.jpg) |
 
-> The recording was made with the app's local `e2e` signer (a throwaway Testnet demo key), so no wallet pop-up appears in it. With a real wallet, your wallet asks you to approve at the "Approve in your wallet" step. The e2e signer only exists in `npm run dev:e2e` and is not in production builds.
+> The recordings were made with the app's local `e2e` signer (a throwaway Testnet demo key), so no wallet pop-up appears in it. With a real wallet, your wallet asks you to approve at the "Approve in your wallet" step. The e2e signer only exists in `npm run dev:e2e` and is not in production builds.
 
 ## Scope
 
