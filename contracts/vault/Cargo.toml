@@ -1,0 +1,16 @@
+[package]
+name = "stellar-vault"
+version = "0.1.0"
+edition = "2021"
+description = "StellarVault: single-asset Soroban vault that issues proportional shares for USDC deposits"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
